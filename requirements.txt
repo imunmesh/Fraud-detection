@@ -1,0 +1,24 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+xgboost>=2.0
+joblib>=1.3
+pytest>=7.4
+google-genai>=1.0      # official Gemini SDK (--backend gemini)
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
+pydantic>=2.0
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+alembic>=1.13
+httpx>=0.27            # FastAPI TestClient
+
+# Other LLM backends (optional; the offline "template" backend needs none of them)
+# anthropic>=0.30     # for --backend anthropic
+# (--backend openai uses only the standard library, e.g. against Ollama)
+
+# Week 4 (uncomment when you get there)
+# streamlit>=1.30
+# duckdb>=0.10
+# shap>=0.44          # only if you want SHAP plots in the app
